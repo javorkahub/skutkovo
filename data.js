@@ -220,3 +220,19 @@ Posledný dielik je vždy pod krabicou.
 Roztoč arénu. Gravitácia čaká na svoju šancu.
 Odíde a vráti sa. Na rozdiel od požičaného pera.
 Postav vežu, zlož ju a skús prekonať svoj čas.`.split('\n'))
+
+const additions = [
+  ['Dres Real Madrid', 6, 2, 'Biely dres a špagety na obed. Toto bude ťažšie ako El Clásico.', 'futbal real madrid'],
+  ['Dres FC Barcelona', 6, 2, 'Tiki-taka na chodbe. Mama práve odpískala koniec prvého polčasu.', 'futbal barca barça'],
+  ['Album s futbalovými kartičkami', 6, 2, 'Máš trikrát toho istého brankára? Aspoň máš pokrytú celú bránu.', 'futbal karticky album'],
+  ['Futbalové Monopoly', 5, 3, 'Kúpiš celý klub a o dve políčka ďalej nemáš ani na párok.', 'futbal monopoly'],
+  ['LEGO Štadión Santiago Bernabéu', 1, 5, 'Real hrá dnes u teba. Lístky do prvého radu majú plyšáky.', 'futbal real madrid santiago bernabeo'],
+  ['Mobil', 3, 5, 'Prvá správa od mamy príde z vedľajšej izby. „Príď jesť.“', 'telefon smartfon smartphone'],
+  ['Tablet', 3, 4, 'Na veľkej obrazovke vidno každý detail. Aj odtlačky po čokoláde.', 'tablet'],
+  ['EA SPORTS FC 27 pre PS5', 5, 3, 'Gól v 90. minúte. Opakovačku si pozrieš sedemkrát. Súper ani raz.', 'ps hra fc27 fc 27 playstation futbal'],
+  ['LEGO Futbalové ihrisko', 1, 3, 'Rozhodca stojí na jednej kocke. Aj tak videl ten faul lepšie ako ty.', 'futbal ihrisko']
+]
+for (const [name,cat,cost,joke,tags] of additions) {
+  toys.push({id:toys.length,name,cat,cost,tags,isNew:true})
+  jokes.push(joke)
+}
