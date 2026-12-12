@@ -230,7 +230,8 @@ const additions = [
   ['Mobil', 3, 5, 'Prvá správa od mamy príde z vedľajšej izby. „Príď jesť.“', 'telefon smartfon smartphone'],
   ['Tablet', 3, 4, 'Na veľkej obrazovke vidno každý detail. Aj odtlačky po čokoláde.', 'tablet'],
   ['EA SPORTS FC 27 pre PS5', 5, 3, 'Gól v 90. minúte. Opakovačku si pozrieš sedemkrát. Súper ani raz.', 'ps hra fc27 fc 27 playstation futbal'],
-  ['LEGO Futbalové ihrisko', 1, 3, 'Rozhodca stojí na jednej kocke. Aj tak videl ten faul lepšie ako ty.', 'futbal ihrisko']
+  ['LEGO Futbalové ihrisko', 1, 3, 'Rozhodca stojí na jednej kocke. Aj tak videl ten faul lepšie ako ty.', 'futbal ihrisko'],
+  ['LEGO Štadión Camp Nou', 1, 5, 'Postav si vlastný Camp Nou. Yamal už čaká v tuneli, ale rozhodca sa stratil pod gaučom.', 'futbal fc barcelona barca barça camp nou yamal']
 ]
 for (const [name,cat,cost,joke,tags] of additions) {
   toys.push({id:toys.length,name,cat,cost,tags,isNew:true})
