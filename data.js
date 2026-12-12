@@ -102,9 +102,9 @@ const toys=`1LEGO Technic Ferrari F1
 const hints=`Prestriem stôl celej rodine.
 Pomôžem odniesť ľahký nákup.
 Odložím po večeri riad.
-Spárujem čisté ponožky.
+Poskladám a odložím opraté oblečenie.
 Upracem spoločné hračky.
-Polejem doma kvety.
+Odložím umytý riad z umývačky.
 Pripravím súrodencovi desiatu.
 Prečítam niekomu rozprávku.
 Zavolám starým rodičom.
@@ -116,9 +116,9 @@ Pochválim niekoho za snahu.
 Vypočujem si kamaráta bez skákania do reči.
 Pustím niekoho pred seba v rade.
 Pomôžem upratať triedu.
-Vytriedim doma papier a plasty.
-Vymením zvieratku vodu v miske.
-S rodičmi vyberiem hračku na darovanie.`.split('\n')
+Pochváľ mamu, že aká je pekná.
+Pomôžem svojmu bratovi splniť úlohu od rodičov.
+S rodičmi pôjdem na nákupy.`.split('\n')
 const quips=['','Šéf stavby si ty. Aj keď poslednú kocku nájdeš až ráno v ponožke.','Profesionálny strážca vankúša. Plat si pýta v objatiach.','Zapni a ukáž, čo vieš. Rodičia si aj tak vypýtajú prvé kolo.','Parkovanie pod gaučom zadarmo. Vyťahovanie na vlastnú päsť.','Rodinný turnaj môže začať. Výhovorka „ja som ešte len trénoval“ platí raz.','Gauč si dá pauzu. Dnes zbieraš XP v reálnom svete.','Tvoj nápad, tvoje pravidlá. Upratovanie je posledný level.','Hlavná postava čaká na scenár. Dejový zvrat máš na starosti ty.']
 const jokes=`Pit stop v obývačke. Pozor na zákrutu pri papučiach.
 Objatie na plný výkon aj bez nabíjačky.
